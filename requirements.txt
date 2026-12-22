@@ -1,0 +1,5 @@
+# Python 3.10 or newer. Ollama must be installed separately (https://ollama.com).
+chromadb>=1.0
+sentence-transformers>=3.0
+requests>=2.31
+streamlit>=1.50
