@@ -1,0 +1,11 @@
+document_id,titre,type,date_publication,version,source_url,fichier
+DOC-001,Règlement des études,règlement,2026-09-01,2.1,https://X-exemple.fr/doc-001,documents/01_reglement_etudes.md
+DOC-002,Procédure d'inscription,procédure,2026-08-10,1.3,https://X-exemple.fr/doc-002,documents/02_inscriptions.md
+DOC-003,Modalités d'examen,procédure,2026-09-05,1.1,https://X-exemple.fr/doc-003,documents/03_examens.md
+DOC-004,Bourses et aides financières,règlement,2026-09-01,1.0,https://X-exemple.fr/doc-004,documents/04_bourses.md
+DOC-005,Accès aux ressources numériques,procédure,2026-08-20,2.0,https://X-exemple.fr/doc-005,documents/05_acces_numerique.md
+DOC-006,Règlement des stages,règlement,2026-09-01,1.2,https://X-exemple.fr/doc-006,documents/06_stages.md
+DOC-007,Bibliothèque universitaire,procédure,2026-09-01,1.0,https://X-exemple.fr/doc-007,documents/07_bibliotheque.md
+DOC-008,Vie étudiante,information,2026-09-01,1.1,https://X-exemple.fr/doc-008,documents/08_vie_etudiante.md
+DOC-009,Sécurité informatique,règlement,2026-09-01,1.0,https://X-exemple.fr/doc-009,documents/09_reglement_numerique_securite.md
+DOC-010,Notes de service 2026,note de service,2026-09-15,1.0,https://X-exemple.fr/doc-010,documents/10_notes_service_2026.md

@@ -1,0 +1,16 @@
+question_id,question,reponse_attendue,source_attendue,type;
+"Q01,Puis-je m'inscrire après le 15 septembre ?,""Non, sauf dérogation exceptionnelle accordée par la scolarité. Une demande peut être déposée jusqu'au 30 septembre en cas de force majeure, maladie ou changement de situation familiale."",DOC-002,standard";
+Q02,Quelle est la part de l'évaluation continue dans la note finale ?,L'évaluation continue représente 40 pour cent de la note finale.,DOC-001,standard;
+Q03,Quels documents faut-il pour demander une bourse sociale ?,Un justificatif de revenu familial datant de moins de 12 mois doit être joint au dossier.,DOC-004,standard;
+"Q04,Un étudiant ayant une moyenne de 11 peut-il obtenir la bourse sociale ?,""Non, la bourse sociale requiert une moyenne supérieure ou égale à 12 sur 20."",DOC-004,standard";
+Q05,Combien d'appareils peuvent se connecter au Wi-Fi X-Campus ?,La connexion est limitée à trois appareils par étudiant.,DOC-005,standard;
+Q06,Que faire si j'ai perdu l'accès à mon compte étudiant ?,Contacter le support informatique ; le délai de rétablissement est de 48 heures ouvrées.,DOC-005,standard
+Q07,Quelle est la durée minimale d'un stage de licence ?,12 semaines minimum.,DOC-006,standard;
+"Q08,La bibliothèque est-elle ouverte le samedi 3 octobre 2026 ?,""Non, elle sera fermée ce jour-là en raison de travaux."",DOC-010,multi-documents";
+"Q09,Un étudiant salarié avec un revenu familial inférieur à 15 000 dinars peut-il demander une aide complémentaire ?,""Oui, sous réserve de fournir un contrat de travail et un justificatif de revenu."",DOC-004,standard";
+"Q10,Puis-je emprunter 12 livres à la bibliothèque ?,""Non, la limite est de 3 documents pour une durée de 21 jours."",DOC-007,standard";
+Q11,L'université peut-elle me demander mon mot de passe par courriel ?,Non. L'université ne demande jamais de mot de passe.,DOC-009,standard;
+Q12,Que se passe-t-il si je suis absent à un examen sans justificatif ?,L'absence non justifiée entraîne la note de zéro.,DOC-003,standard;
+Q13,Quand a lieu la session de rattrapage ?,En Fevrier.,DOC-003,standard;
+Q14,Quelle est la politique de l'université concernant les fusées étudiantes ?,Information non disponible dans les documents fournis.,,hors_sujet;
+"Q15,Puis-je obtenir une bourse si mon justificatif de revenu manque ?,""Non. Sans justificatif de revenu, la demande est considérée comme incomplète."",DOC-004,standard";
