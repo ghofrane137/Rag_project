@@ -1,0 +1,6 @@
+﻿question,expected_answerable,expected_source,expected_facts
+Quelle est la part de l'évaluation continue dans la note finale ?,oui,documents/01_reglement_etudes.md,40
+Que faire si j'ai perdu l'accès à mon compte étudiant ?,oui,documents/05_acces_numerique.md,48 heures
+Quelle est la durée minimale d'un stage de licence ?,oui,documents/06_stages.md,12 semaines
+Que se passe-t-il si je suis absent à un examen sans justificatif ?,oui,documents/03_examens.md,zéro
+Quelle est la politique de l'université concernant les fusées étudiantes ?,non,,

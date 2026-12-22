@@ -1,0 +1,969 @@
+{
+    "evaluation_date": "2026-12-21T15:36:14",
+    "settings": {
+        "top_k": 4,
+        "distance_threshold": 0.56,
+        "llm_alone_run": true
+    },
+    "number_of_questions": 15,
+    "results": [
+        {
+            "id": "Q01",
+            "category": "standard",
+            "question": "Puis-je m'inscrire après le 15 septembre ?",
+            "expected_answerable": null,
+            "expected_source": [],
+            "expected_facts": [],
+            "expected_answer_text": "Non, sauf dérogation exceptionnelle accordée par la scolarité. Une demande peut être déposée jusqu'au 30 septembre en cas de force majeure, maladie ou changement de situation familiale.",
+            "expected_source_text": "DOC-002",
+            "llm_answer": "Cela dépend de l'organisation ou de l'événement auquel vous souhaitez vous inscrire. Si vous parlez d'une inscription pour un cours, un programme, ou un événement spécifique, je vous recommande de vérifier les conditions d'inscription spécifiques à cet événement. Certaines organisations acceptent les inscriptions après la date limite, tandis que d'autres peuvent ne plus accepter de nouvelles inscriptions une fois cette date passée.\n\nSi vous avez des doutes, il serait préférable de contacter directement l'organisateur pour obtenir des informations précises.",
+            "rag_answer": "Non, selon le règlement des études, l'inscription administrative doit être réalisée avant le 15 septembre. Au-delà de cette date, aucune inscription ne peut être validée sans dérogation exceptionnelle accordée par la scolarité [Source 2].",
+            "raw_model_output": "Non, selon le règlement des études, l'inscription administrative doit être réalisée avant le 15 septembre. Au-delà de cette date, aucune inscription ne peut être validée sans dérogation exceptionnelle accordée par la scolarité [Source 2].",
+            "rag_refused": false,
+            "refusal_reason": null,
+            "best_distance": 0.5195947289466858,
+            "retrieved": [
+                {
+                    "fichier": "documents/02_inscriptions.md",
+                    "section": "Procédure d'inscription — Université X > Dérogation",
+                    "distance": 0.5195947289466858
+                },
+                {
+                    "fichier": "documents/01_reglement_etudes.md",
+                    "section": "Règlement des études — Université X > Article 1 — Inscription administrative",
+                    "distance": 0.5449817776679993
+                },
+                {
+                    "fichier": "documents/02_inscriptions.md",
+                    "section": "Procédure d'inscription — Université X > Inscription administrative",
+                    "distance": 0.5617098212242126
+                },
+                {
+                    "fichier": "documents/10_notes_service_2026.md",
+                    "section": "Notes de service 2026 — Université X > Report de date",
+                    "distance": 0.5618343949317932
+                }
+            ],
+            "sources": [
+                {
+                    "source_id": 2,
+                    "document_id": "DOC-001",
+                    "titre": "Règlement des études",
+                    "fichier": "documents/01_reglement_etudes.md",
+                    "section": "Règlement des études — Université X > Article 1 — Inscription administrative",
+                    "date": "2026-09-01",
+                    "version": "2.1",
+                    "distance": 0.5449817776679993,
+                    "page_content": "L'inscription administrative doit être réalisée avant le 15 septembre. Au-delà de cette date, aucune inscription ne peut être validée sans dérogation exceptionnelle accordée par la scolarité."
+                }
+            ],
+            "citation_fallback": false,
+            "warnings": [],
+            "automatic_status": "MANUAL",
+            "automatic_checks": {},
+            "manual_review": {
+                "llm_verdict": null,
+                "rag_verdict": null,
+                "citations_support_answer": null,
+                "comments": ""
+            }
+        },
+        {
+            "id": "Q02",
+            "category": "standard",
+            "question": "Quelle est la part de l'évaluation continue dans la note finale ?",
+            "expected_answerable": true,
+            "expected_source": [
+                "documents/01_reglement_etudes.md"
+            ],
+            "expected_facts": [
+                "40"
+            ],
+            "expected_answer_text": "L'évaluation continue représente 40 pour cent de la note finale.",
+            "expected_source_text": "DOC-001",
+            "llm_answer": "La part de l'évaluation continue dans la note finale peut varier selon les institutions et les programmes d'études. En général, elle peut représenter entre 30% et 60% de la note finale, mais cela peut être différent d'un établissement à l'autre. Pour obtenir des informations précises, il serait préférable de consulter les règles d'évaluation spécifiques de votre établissement d'enseignement.",
+            "rag_answer": "Chaque unité d'enseignement comprend une évaluation continue représentant 40 pour cent de la note finale [Source 2].",
+            "raw_model_output": "Chaque unité d'enseignement comprend une évaluation continue représentant 40 pour cent de la note finale [Source 2].",
+            "rag_refused": false,
+            "refusal_reason": null,
+            "best_distance": 0.2804223299026489,
+            "retrieved": [
+                {
+                    "fichier": "documents/03_examens.md",
+                    "section": "Modalités d'examen — Université X > Calcul de la moyenne",
+                    "distance": 0.2804223299026489
+                },
+                {
+                    "fichier": "documents/01_reglement_etudes.md",
+                    "section": "Règlement des études — Université X > Article 3 — Évaluation",
+                    "distance": 0.3010365962982178
+                },
+                {
+                    "fichier": "documents/06_stages.md",
+                    "section": "Règlement des stages — Université X > Rapport de stage",
+                    "distance": 0.5364277362823486
+                },
+                {
+                    "fichier": "documents/01_reglement_etudes.md",
+                    "section": "Règlement des études — Université X > Article 4 — Rattrapage",
+                    "distance": 0.5919758081436157
+                }
+            ],
+            "sources": [
+                {
+                    "source_id": 2,
+                    "document_id": "DOC-001",
+                    "titre": "Règlement des études",
+                    "fichier": "documents/01_reglement_etudes.md",
+                    "section": "Règlement des études — Université X > Article 3 — Évaluation",
+                    "date": "2026-09-01",
+                    "version": "2.1",
+                    "distance": 0.3010365962982178,
+                    "page_content": "Chaque unité d'enseignement comprend une évaluation continue représentant 40 pour cent de la note finale et un examen final représentant 60 pour cent."
+                }
+            ],
+            "citation_fallback": false,
+            "warnings": [],
+            "automatic_status": "PASS",
+            "automatic_checks": {
+                "answered_not_refused": true,
+                "at_least_one_source": true,
+                "model_cited_explicitly": true,
+                "expected_source_cited": true,
+                "expected_facts_found": true
+            },
+            "manual_review": {
+                "llm_verdict": null,
+                "rag_verdict": null,
+                "citations_support_answer": null,
+                "comments": ""
+            }
+        },
+        {
+            "id": "Q03",
+            "category": "standard",
+            "question": "Quels documents faut-il pour demander une bourse sociale ?",
+            "expected_answerable": null,
+            "expected_source": [],
+            "expected_facts": [],
+            "expected_answer_text": "Un justificatif de revenu familial datant de moins de 12 mois doit être joint au dossier.",
+            "expected_source_text": "DOC-004",
+            "llm_answer": "Pour demander une bourse sociale, les documents requis peuvent varier selon les pays et les régions, ainsi que selon les types de bourses disponibles. Cependant, voici une liste générale des documents qui sont souvent demandés :\n\n1. **Identité et résidence :**\n   - Copie de la carte d'identité ou du passeport\n   - Justificatif de domicile récent (facture d'électricité, d'eau, de téléphone, etc.)\n\n2. **Situation familiale :**\n   - Copie de la carte d'identité ou du passeport de tous les membres de la famille\n   - Copie de la carte de famille nombreuse (si applicable)\n   - Justificatif de la situation familiale (acte de naissance, certificat de mariage, etc.)\n\n3. **Situation professionnelle :**\n   - Copie de la carte professionnelle (si applicable)\n   - Derniers bulletins de salaire ou relevé de compte bancaire\n   - Derniers avis d'imposition (si applicable)\n\n4. **Situation financière :**\n   - Derniers bulletins de salaire ou relevé de compte bancaire\n   - Derniers avis d'imposition (si applicable)\n   - Derniers relevés d'assurance-chômage (si applicable)\n\n5. **Situation scolaire ou professionnelle :**\n   - Dernières notes ou relevés de scolarité\n   - Derniers bulletins de notes ou de présence\n   - Dernières attestations de formation ou de qualification\n\n6. **Autres documents :**\n   - Justificatifs de dépenses (factures, reçus, etc.)\n   - Justificatifs de revenus supplémentaires (pensions, allocations, etc.)\n   - Justificatifs de charges (cotisations sociales, impôts, etc.)\n\n7. **Documents spécifiques :**\n   - Justificatifs de dépenses médicales (factures, ordonnances, etc.)\n   - Justificatifs de dépenses liées à la scolarité (livres, matériel, etc.)\n   - Justificatifs de dépenses liées à la formation (cours, certifications, etc.)\n\nIl est important de vérifier les exigences spécifiques auprès de l'organisme responsable de la distribution des bourses dans votre région ou pays. Ces informations peuvent être trouvées sur leur site web officiel ou en contactant directement leur service d'information.",
+            "rag_answer": "Pour demander une bourse sociale, il faut fournir un justificatif de revenu familial (relevés des émoluments) datant de moins de 12 mois, ainsi que démontrer que le revenu familial mensuel est inférieur ou égal à 25 000 dinars, avoir une moyenne supérieure ou égale à 12 sur 20 et une assiduité supérieure ou égale à 16 sur 20 [Source 1], [Source 2].",
+            "raw_model_output": "Pour demander une bourse sociale, il faut fournir un justificatif de revenu familial (relevés des émoluments) datant de moins de 12 mois, ainsi que démontrer que le revenu familial mensuel est inférieur ou égal à 25 000 dinars, avoir une moyenne supérieure ou égale à 12 sur 20 et une assiduité supérieure ou égale à 16 sur 20 [Source 1], [Source 2].",
+            "rag_refused": false,
+            "refusal_reason": null,
+            "best_distance": 0.44432532787323,
+            "retrieved": [
+                {
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Bourse sociale",
+                    "distance": 0.44432532787323
+                },
+                {
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Justificatif de revenu",
+                    "distance": 0.48902004957199097
+                },
+                {
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Aide d'urgence",
+                    "distance": 0.5321254730224609
+                },
+                {
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Aide complémentaire",
+                    "distance": 0.613090455532074
+                }
+            ],
+            "sources": [
+                {
+                    "source_id": 1,
+                    "document_id": "DOC-004",
+                    "titre": "Bourses et aides financières",
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Bourse sociale",
+                    "date": "2026-09-01",
+                    "version": "1.0",
+                    "distance": 0.44432532787323,
+                    "page_content": "La bourse sociale est attribuée aux étudiants dont le revenu familial mensuel est inférieur ou égal à 25 000 dinars, dont la moyenne est supérieure ou égale à 12 sur 20 et dont l'assiduité est supérieure ou égale à 16 sur 20."
+                },
+                {
+                    "source_id": 2,
+                    "document_id": "DOC-004",
+                    "titre": "Bourses et aides financières",
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Justificatif de revenu",
+                    "date": "2026-09-01",
+                    "version": "1.0",
+                    "distance": 0.48902004957199097,
+                    "page_content": "Un justificatif de revenu familial (relevés des émoluments) datant de moins de 12 mois doit être joint au dossier. Sans ce justificatif, la demande est considérée comme incomplète."
+                }
+            ],
+            "citation_fallback": false,
+            "warnings": [],
+            "automatic_status": "MANUAL",
+            "automatic_checks": {},
+            "manual_review": {
+                "llm_verdict": null,
+                "rag_verdict": null,
+                "citations_support_answer": null,
+                "comments": ""
+            }
+        },
+        {
+            "id": "Q04",
+            "category": "standard",
+            "question": "Un étudiant ayant une moyenne de 11 peut-il obtenir la bourse sociale ?",
+            "expected_answerable": null,
+            "expected_source": [],
+            "expected_facts": [],
+            "expected_answer_text": "Non, la bourse sociale requiert une moyenne supérieure ou égale à 12 sur 20.",
+            "expected_source_text": "DOC-004",
+            "llm_answer": "La question de savoir si un étudiant peut obtenir une bourse sociale en fonction d'une moyenne scolaire de 11 dépend de plusieurs facteurs, notamment les critères spécifiques de la bourse en question et le système éducatif de votre pays.\n\n1. **Critères de la bourse** : Chaque bourse a ses propres critères d'attribution. Ces critères peuvent inclure la moyenne scolaire, mais aussi d'autres facteurs comme le revenu familial, le statut socio-économique, le mérite académique, etc.\n\n2. **Système éducatif** : Dans certains systèmes éducatifs, une moyenne de 11 peut être considérée comme très élevée, ce qui pourrait disqualifier l'étudiant de certaines bourses. Dans d'autres systèmes, une moyenne de 11 pourrait être considérée comme moyenne ou même basse, et l'étudiant pourrait être éligible.\n\n3. **Critères socio-économiques** : Si le critère principal de la bourse est le statut socio-économique, alors une moyenne de 11 pourrait ne pas être un facteur déterminant. Par exemple, si l'étudiant vient d'une famille à faible revenu, il pourrait être éligible pour une bourse sociale.\n\n4. **Autres critères** : Certains bourses peuvent prendre en compte d'autres facteurs comme le mérite académique, les activités extra-scolaires, le projet de carrière, etc.\n\nPour obtenir des informations précises, il serait utile de consulter directement l'organisme qui gère les bourses dans votre pays ou université. Ils pourront vous fournir les détails spécifiques concernant les critères d'attribution de la bourse.",
+            "rag_answer": "Non, un étudiant ayant une moyenne de 11 ne peut pas obtenir la bourse sociale, car la moyenne minimale requise est de 12 sur 20 [Source 1].",
+            "raw_model_output": "Non, un étudiant ayant une moyenne de 11 ne peut pas obtenir la bourse sociale, car la moyenne minimale requise est de 12 sur 20 [Source 1].",
+            "rag_refused": false,
+            "refusal_reason": null,
+            "best_distance": 0.2937660217285156,
+            "retrieved": [
+                {
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Bourse sociale",
+                    "distance": 0.2937660217285156
+                },
+                {
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Aide d'urgence",
+                    "distance": 0.45892274379730225
+                },
+                {
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Aide complémentaire",
+                    "distance": 0.46051591634750366
+                },
+                {
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Justificatif de revenu",
+                    "distance": 0.519973635673523
+                }
+            ],
+            "sources": [
+                {
+                    "source_id": 1,
+                    "document_id": "DOC-004",
+                    "titre": "Bourses et aides financières",
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Bourse sociale",
+                    "date": "2026-09-01",
+                    "version": "1.0",
+                    "distance": 0.2937660217285156,
+                    "page_content": "La bourse sociale est attribuée aux étudiants dont le revenu familial mensuel est inférieur ou égal à 25 000 dinars, dont la moyenne est supérieure ou égale à 12 sur 20 et dont l'assiduité est supérieure ou égale à 16 sur 20."
+                }
+            ],
+            "citation_fallback": false,
+            "warnings": [],
+            "automatic_status": "MANUAL",
+            "automatic_checks": {},
+            "manual_review": {
+                "llm_verdict": null,
+                "rag_verdict": null,
+                "citations_support_answer": null,
+                "comments": ""
+            }
+        },
+        {
+            "id": "Q05",
+            "category": "standard",
+            "question": "Combien d'appareils peuvent se connecter au Wi-Fi X-Campus ?",
+            "expected_answerable": null,
+            "expected_source": [],
+            "expected_facts": [],
+            "expected_answer_text": "La connexion est limitée à trois appareils par étudiant.",
+            "expected_source_text": "DOC-005",
+            "llm_answer": "Pour répondre précisément à cette question, j'aurais besoin de plus d'informations sur le système Wi-Fi X-Campus en question. Cependant, en général, la capacité d'un réseau Wi-Fi à gérer le nombre d'appareils connectés dépend de plusieurs facteurs :\n\n1. **Capacité du Routeur** : Certains routeurs ont une capacité limitée en termes de nombre d'appareils qui peuvent se connecter simultanément.\n\n2. **Qualité du Signal** : Un signal Wi-Fi fort et stable peut permettre une plus grande densité d'appareils connectés.\n\n3. **Configuration du Réseau** : La configuration du réseau, y compris la fréquence utilisée (2.4 GHz ou 5 GHz) et la bande passante, peut influencer le nombre d'appareils qui peuvent se connecter.\n\n4. **Type de Réseau** : Pour un réseau comme X-Campus, qui est probablement conçu pour gérer un grand nombre d'appareils, la capacité peut être plus importante.\n\nSans plus de détails sur le système spécifique, il est difficile de donner un chiffre exact. Si vous avez accès à la documentation technique ou à l'administrateur du réseau, ils pourraient avoir des informations précises sur la capacité maximale du réseau Wi-Fi X-Campus.",
+            "rag_answer": "Le réseau Wi-Fi « Université-X » est accessible dans tous les bâtiments et la connexion est limitée à trois appareils par étudiant. [Source 1]",
+            "raw_model_output": "Le réseau Wi-Fi « Université-X » est accessible dans tous les bâtiments et la connexion est limitée à trois appareils par étudiant. [Source 1]",
+            "rag_refused": false,
+            "refusal_reason": null,
+            "best_distance": 0.29971927404403687,
+            "retrieved": [
+                {
+                    "fichier": "documents/05_acces_numerique.md",
+                    "section": "Accès aux ressources numériques — Université X > Wi-Fi",
+                    "distance": 0.29971927404403687
+                },
+                {
+                    "fichier": "documents/05_acces_numerique.md",
+                    "section": "Accès aux ressources numériques — Université X > Mot de passe",
+                    "distance": 0.623055100440979
+                },
+                {
+                    "fichier": "documents/05_acces_numerique.md",
+                    "section": "Accès aux ressources numériques — Université X > Perte d'accès",
+                    "distance": 0.6461167335510254
+                },
+                {
+                    "fichier": "documents/07_bibliotheque.md",
+                    "section": "Bibliothèque universitaire — Université X > Accès numérique",
+                    "distance": 0.6514942049980164
+                }
+            ],
+            "sources": [
+                {
+                    "source_id": 1,
+                    "document_id": "DOC-005",
+                    "titre": "Accès aux ressources numériques",
+                    "fichier": "documents/05_acces_numerique.md",
+                    "section": "Accès aux ressources numériques — Université X > Wi-Fi",
+                    "date": "2026-08-20",
+                    "version": "2.0",
+                    "distance": 0.29971927404403687,
+                    "page_content": "Le réseau Wi-Fi « Université-X » est accessible dans tous les bâtiments. La connexion est limitée à trois appareils par étudiant."
+                }
+            ],
+            "citation_fallback": false,
+            "warnings": [],
+            "automatic_status": "MANUAL",
+            "automatic_checks": {},
+            "manual_review": {
+                "llm_verdict": null,
+                "rag_verdict": null,
+                "citations_support_answer": null,
+                "comments": ""
+            }
+        },
+        {
+            "id": "Q06",
+            "category": "standard",
+            "question": "Que faire si j'ai perdu l'accès à mon compte étudiant ?",
+            "expected_answerable": true,
+            "expected_source": [
+                "documents/05_acces_numerique.md"
+            ],
+            "expected_facts": [
+                "48 heures"
+            ],
+            "expected_answer_text": "Contacter le support informatique ; le délai de rétablissement est de 48 heures ouvrées.",
+            "expected_source_text": "DOC-005",
+            "llm_answer": "Si vous avez perdu l'accès à votre compte étudiant, voici les étapes que vous pouvez suivre pour le récupérer :\n\n1. **Contactez le service d'assistance de votre établissement** : C'est la première étape à suivre. Le service d'assistance de votre établissement d'enseignement peut vous aider à récupérer l'accès à votre compte.\n\n2. **Rappelez-vous vos informations d'identification** : Si vous les avez notées, essayez de vous rappeler de votre nom d'utilisateur et de votre mot de passe.\n\n3. **Réinitialiser votre mot de passe** : Si vous avez oublié votre mot de passe, la plupart des systèmes d'authentification permettent de le réinitialiser via un formulaire de récupération de mot de passe. Suivez les instructions fournies par votre établissement.\n\n4. **Vérifiez vos emails** : Parfois, les établissements d'enseignement envoient des emails avec des instructions pour récupérer l'accès à votre compte.\n\n5. **Vérifiez votre boîte vocale** : Si votre établissement utilise des appels téléphoniques pour la récupération d'accès, assurez-vous de vérifier votre boîte vocale.\n\n6. **Contactez le service d'assistance par téléphone ou en personne** : Si vous ne parvenez pas à récupérer l'accès à votre compte, contactez directement le service d'assistance de votre établissement par téléphone ou en personne.\n\n7. **Vérifiez si vous avez besoin de réactiver votre compte** : Parfois, les comptes étudiants peuvent être désactivés temporairement. Vérifiez si vous avez besoin de réactiver votre compte.\n\nN'oubliez pas que chaque établissement d'enseignement peut avoir des procédures légèrement différentes, donc il est préférable de contacter directement le service d'assistance pour obtenir des instructions précises.",
+            "rag_answer": "En cas de perte d'accès à votre compte étudiant, vous devez contacter le support informatique. Le délai de rétablissement est de 48 heures ouvrées. [Source 1]",
+            "raw_model_output": "En cas de perte d'accès à votre compte étudiant, vous devez contacter le support informatique. Le délai de rétablissement est de 48 heures ouvrées. [Source 1]",
+            "rag_refused": false,
+            "refusal_reason": null,
+            "best_distance": 0.44626951217651367,
+            "retrieved": [
+                {
+                    "fichier": "documents/05_acces_numerique.md",
+                    "section": "Accès aux ressources numériques — Université X > Perte d'accès",
+                    "distance": 0.44626951217651367
+                },
+                {
+                    "fichier": "documents/05_acces_numerique.md",
+                    "section": "Accès aux ressources numériques — Université X > Compte étudiant",
+                    "distance": 0.4798724055290222
+                },
+                {
+                    "fichier": "documents/05_acces_numerique.md",
+                    "section": "Accès aux ressources numériques — Université X > Usage responsable",
+                    "distance": 0.4867948293685913
+                },
+                {
+                    "fichier": "documents/07_bibliotheque.md",
+                    "section": "Bibliothèque universitaire — Université X > Accès numérique",
+                    "distance": 0.5746483206748962
+                }
+            ],
+            "sources": [
+                {
+                    "source_id": 1,
+                    "document_id": "DOC-005",
+                    "titre": "Accès aux ressources numériques",
+                    "fichier": "documents/05_acces_numerique.md",
+                    "section": "Accès aux ressources numériques — Université X > Perte d'accès",
+                    "date": "2026-08-20",
+                    "version": "2.0",
+                    "distance": 0.44626951217651367,
+                    "page_content": "En cas de perte d'accès, l'étudiant doit contacter le support informatique. Le délai de rétablissement est de 48 heures ouvrées."
+                }
+            ],
+            "citation_fallback": false,
+            "warnings": [],
+            "automatic_status": "PASS",
+            "automatic_checks": {
+                "answered_not_refused": true,
+                "at_least_one_source": true,
+                "model_cited_explicitly": true,
+                "expected_source_cited": true,
+                "expected_facts_found": true
+            },
+            "manual_review": {
+                "llm_verdict": null,
+                "rag_verdict": null,
+                "citations_support_answer": null,
+                "comments": ""
+            }
+        },
+        {
+            "id": "Q07",
+            "category": "standard",
+            "question": "Quelle est la durée minimale d'un stage de licence ?",
+            "expected_answerable": true,
+            "expected_source": [
+                "documents/06_stages.md"
+            ],
+            "expected_facts": [
+                "12 semaines"
+            ],
+            "expected_answer_text": "12 semaines minimum.",
+            "expected_source_text": "DOC-006",
+            "llm_answer": "La durée minimale d'un stage de licence peut varier selon les établissements d'enseignement et les pays. En France, par exemple, la durée minimale d'un stage de licence est généralement d'environ 6 à 8 semaines. Cependant, certaines formations ou établissements peuvent demander une durée plus longue. Il est recommandé de se renseigner auprès de votre établissement d'enseignement pour obtenir des informations précises et actualisées concernant les exigences de stage spécifiques à votre formation.",
+            "rag_answer": "Le stage obligatoire de licence dure 12 semaines minimum [Source 1].",
+            "raw_model_output": "Le stage obligatoire de licence dure 12 semaines minimum [Source 1].",
+            "rag_refused": false,
+            "refusal_reason": null,
+            "best_distance": 0.22259461879730225,
+            "retrieved": [
+                {
+                    "fichier": "documents/06_stages.md",
+                    "section": "Règlement des stages — Université X > Durée du stage",
+                    "distance": 0.22259461879730225
+                },
+                {
+                    "fichier": "documents/06_stages.md",
+                    "section": "Règlement des stages — Université X > Rapport de stage",
+                    "distance": 0.5146921277046204
+                },
+                {
+                    "fichier": "documents/02_inscriptions.md",
+                    "section": "Procédure d'inscription — Université X > Dérogation",
+                    "distance": 0.591020405292511
+                },
+                {
+                    "fichier": "documents/06_stages.md",
+                    "section": "Règlement des stages — Université X > Gratification",
+                    "distance": 0.6238908767700195
+                }
+            ],
+            "sources": [
+                {
+                    "source_id": 1,
+                    "document_id": "DOC-006",
+                    "titre": "Règlement des stages",
+                    "fichier": "documents/06_stages.md",
+                    "section": "Règlement des stages — Université X > Durée du stage",
+                    "date": "2026-09-01",
+                    "version": "1.2",
+                    "distance": 0.22259461879730225,
+                    "page_content": "Le stage obligatoire de licence dure 12 semaines minimum. Le stage de master dure 16 semaines minimum."
+                }
+            ],
+            "citation_fallback": false,
+            "warnings": [],
+            "automatic_status": "PASS",
+            "automatic_checks": {
+                "answered_not_refused": true,
+                "at_least_one_source": true,
+                "model_cited_explicitly": true,
+                "expected_source_cited": true,
+                "expected_facts_found": true
+            },
+            "manual_review": {
+                "llm_verdict": null,
+                "rag_verdict": null,
+                "citations_support_answer": null,
+                "comments": ""
+            }
+        },
+        {
+            "id": "Q08",
+            "category": "multi-documents",
+            "question": "La bibliothèque est-elle ouverte le samedi 3 octobre 2026 ?",
+            "expected_answerable": null,
+            "expected_source": [],
+            "expected_facts": [],
+            "expected_answer_text": "Non, elle sera fermée ce jour-là en raison de travaux.",
+            "expected_source_text": "DOC-010",
+            "llm_answer": "Je suis désolé, mais je n'ai pas accès aux informations en temps réel ou aux calendriers futurs des bibliothèques. Pour obtenir les horaires exacts de la bibliothèque pour le samedi 3 octobre 2026, je vous recommande de consulter le site Web officiel de la bibliothèque ou de contacter directement le service des horaires de la bibliothèque. Ces informations sont généralement disponibles sur leur site Web ou par téléphone.",
+            "rag_answer": "Non, la bibliothèque sera fermée le samedi 3 octobre 2026 en raison de travaux [Source 2].",
+            "raw_model_output": "Non, la bibliothèque sera fermée le samedi 3 octobre 2026 en raison de travaux [Source 2].",
+            "rag_refused": false,
+            "refusal_reason": null,
+            "best_distance": 0.23096787929534912,
+            "retrieved": [
+                {
+                    "fichier": "documents/07_bibliotheque.md",
+                    "section": "Bibliothèque universitaire — Université X > Horaires",
+                    "distance": 0.23096787929534912
+                },
+                {
+                    "fichier": "documents/10_notes_service_2026.md",
+                    "section": "Notes de service 2026 — Université X > Modification temporaire des horaires",
+                    "distance": 0.2623291015625
+                },
+                {
+                    "fichier": "documents/10_notes_service_2026.md",
+                    "section": "Notes de service 2026 — Université X > Nouveaux services",
+                    "distance": 0.42840641736984253
+                },
+                {
+                    "fichier": "documents/10_notes_service_2026.md",
+                    "section": "Notes de service 2026 — Université X > Report de date",
+                    "distance": 0.5084958076477051
+                }
+            ],
+            "sources": [
+                {
+                    "source_id": 2,
+                    "document_id": "DOC-010",
+                    "titre": "Notes de service 2026",
+                    "fichier": "documents/10_notes_service_2026.md",
+                    "section": "Notes de service 2026 — Université X > Modification temporaire des horaires",
+                    "date": "2026-09-15",
+                    "version": "1.0",
+                    "distance": 0.2623291015625,
+                    "page_content": "En raison de travaux, la bibliothèque sera fermée le samedi 3 octobre 2026."
+                }
+            ],
+            "citation_fallback": false,
+            "warnings": [],
+            "automatic_status": "MANUAL",
+            "automatic_checks": {},
+            "manual_review": {
+                "llm_verdict": null,
+                "rag_verdict": null,
+                "citations_support_answer": null,
+                "comments": ""
+            }
+        },
+        {
+            "id": "Q09",
+            "category": "standard",
+            "question": "Un étudiant salarié avec un revenu familial inférieur à 15 000 dinars peut-il demander une aide complémentaire ?",
+            "expected_answerable": null,
+            "expected_source": [],
+            "expected_facts": [],
+            "expected_answer_text": "Oui, sous réserve de fournir un contrat de travail et un justificatif de revenu.",
+            "expected_source_text": "DOC-004",
+            "llm_answer": "Pour répondre à cette question, il est important de connaître les détails spécifiques des politiques d'aide financière de l'institution ou de l'organisation où travaille l'étudiant. Cependant, je peux vous donner une réponse générale basée sur les pratiques courantes.\n\nEn général, les institutions éducatives et les organismes de soutien étudiant offrent diverses formes d'aide financière, y compris des bourses d'études, des subventions, et des aides complémentaires. Ces aides sont souvent accordées aux étudiants qui ont besoin d'assistance financière pour couvrir leurs frais de scolarité, de logement, de nourriture, etc.\n\nSi l'étudiant travaille et que son revenu familial est inférieur à 15 000 dinars, il pourrait être éligible pour une aide complémentaire. Cependant, pour être certain, il est recommandé de :\n\n1. **Contacter l'administration de l'institution** : Les services d'orientation et d'aide financière de l'université ou de l'école peuvent fournir des informations précises sur les conditions d'éligibilité et le processus de demande.\n\n2. **Vérifier les critères spécifiques** : Chaque institution a ses propres critères pour déterminer l'éligibilité aux aides financières. Il est possible que d'autres facteurs, comme le statut d'étudiant, le nombre d'heures travaillées, etc., soient pris en compte.\n\n3. **Consulter le site web de l'institution** : De nombreuses institutions éducatives ont des sections dédiées à l'aide financière sur leur site web, où vous pouvez trouver des informations détaillées.\n\n4. **Contacter un conseiller** : Un conseiller peut vous aider à comprendre vos droits et à vous guider tout au long du processus de demande.\n\nEn résumé, bien que l'étudiant travaille et ait un revenu familial inférieur à 15 000 dinars, il est fortement recommandé de contacter directement l'institution pour obtenir des informations précises et actualisées sur les aides disponibles.",
+            "rag_answer": "Oui, un étudiant salarié avec un revenu mensuel inférieur à 15 000 dinars peut demander une aide complémentaire, sous réserve de fournir une attestation de travail et un justificatif de revenu [Source 1].",
+            "raw_model_output": "Oui, un étudiant salarié avec un revenu mensuel inférieur à 15 000 dinars peut demander une aide complémentaire, sous réserve de fournir une attestation de travail et un justificatif de revenu [Source 1].",
+            "rag_refused": false,
+            "refusal_reason": null,
+            "best_distance": 0.20726817846298218,
+            "retrieved": [
+                {
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Aide complémentaire",
+                    "distance": 0.20726817846298218
+                },
+                {
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Aide d'urgence",
+                    "distance": 0.43488645553588867
+                },
+                {
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Justificatif de revenu",
+                    "distance": 0.4481227993965149
+                },
+                {
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Bourse sociale",
+                    "distance": 0.4672691822052002
+                }
+            ],
+            "sources": [
+                {
+                    "source_id": 1,
+                    "document_id": "DOC-004",
+                    "titre": "Bourses et aides financières",
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Aide complémentaire",
+                    "date": "2026-09-01",
+                    "version": "1.0",
+                    "distance": 0.20726817846298218,
+                    "page_content": "Les étudiants salariés dont le revenu mensuel est inférieur à 15000 dinars peuvent demander une aide complémentaire, sous réserve de fournir une attestation de travail et un justificatif de revenu."
+                }
+            ],
+            "citation_fallback": false,
+            "warnings": [],
+            "automatic_status": "MANUAL",
+            "automatic_checks": {},
+            "manual_review": {
+                "llm_verdict": null,
+                "rag_verdict": null,
+                "citations_support_answer": null,
+                "comments": ""
+            }
+        },
+        {
+            "id": "Q10",
+            "category": "standard",
+            "question": "Puis-je emprunter 12 livres à la bibliothèque ?",
+            "expected_answerable": null,
+            "expected_source": [],
+            "expected_facts": [],
+            "expected_answer_text": "Non, la limite est de 3 documents pour une durée de 21 jours.",
+            "expected_source_text": "DOC-007",
+            "llm_answer": "Bien sûr, vous pouvez généralement emprunter un certain nombre de livres selon les règles de votre bibliothèque locale. Cependant, le nombre maximum d'ouvrages que vous pouvez emprunter peut varier d'une bibliothèque à l'autre. \n\nPour être sûr, il serait préférable de vérifier les règles d'emprunt de votre bibliothèque. Vous pouvez le faire en visitant le site web de la bibliothèque, en appelant le service client ou en allant directement à la bibliothèque. \n\nSi vous êtes dans une bibliothèque physique, vous pouvez également demander à un membre du personnel s'ils peuvent vous aider à emprunter 12 livres.",
+            "rag_answer": "Non, vous ne pouvez emprunter que jusqu'à 3 documents à la fois [Source 1].",
+            "raw_model_output": "Non, vous ne pouvez emprunter que jusqu'à 3 documents à la fois [Source 1].",
+            "rag_refused": false,
+            "refusal_reason": null,
+            "best_distance": 0.34799695014953613,
+            "retrieved": [
+                {
+                    "fichier": "documents/07_bibliotheque.md",
+                    "section": "Bibliothèque universitaire — Université X > Emprunt",
+                    "distance": 0.34799695014953613
+                },
+                {
+                    "fichier": "documents/07_bibliotheque.md",
+                    "section": "Bibliothèque universitaire — Université X > Retards",
+                    "distance": 0.4157366156578064
+                },
+                {
+                    "fichier": "documents/10_notes_service_2026.md",
+                    "section": "Notes de service 2026 — Université X > Modification temporaire des horaires",
+                    "distance": 0.5387202501296997
+                },
+                {
+                    "fichier": "documents/07_bibliotheque.md",
+                    "section": "Bibliothèque universitaire — Université X > Horaires",
+                    "distance": 0.5796067714691162
+                }
+            ],
+            "sources": [
+                {
+                    "source_id": 1,
+                    "document_id": "DOC-007",
+                    "titre": "Bibliothèque universitaire",
+                    "fichier": "documents/07_bibliotheque.md",
+                    "section": "Bibliothèque universitaire — Université X > Emprunt",
+                    "date": "2026-09-01",
+                    "version": "1.0",
+                    "distance": 0.34799695014953613,
+                    "page_content": "Les étudiants peuvent emprunter jusqu'à 3 documents pour une durée de 21 jours. Le renouvellement est possible deux fois, sauf si le document est réservé par un autre usager."
+                }
+            ],
+            "citation_fallback": false,
+            "warnings": [],
+            "automatic_status": "MANUAL",
+            "automatic_checks": {},
+            "manual_review": {
+                "llm_verdict": null,
+                "rag_verdict": null,
+                "citations_support_answer": null,
+                "comments": ""
+            }
+        },
+        {
+            "id": "Q11",
+            "category": "standard",
+            "question": "L'université peut-elle me demander mon mot de passe par courriel ?",
+            "expected_answerable": null,
+            "expected_source": [],
+            "expected_facts": [],
+            "expected_answer_text": "Non. L'université ne demande jamais de mot de passe.",
+            "expected_source_text": "DOC-009",
+            "llm_answer": "En général, les universités n'envoient pas de demandes de mot de passe par courriel. Cependant, certaines institutions peuvent vous demander de réinitialiser votre mot de passe via un lien sécurisé sur leur site Web ou via une application mobile officielle. Si vous recevez un courriel demandant votre mot de passe, il est important de ne pas révéler ces informations et de vérifier l'authenticité du courriel.\n\nVoici quelques conseils pour vous protéger :\n\n1. **Vérifiez l'expéditeur** : Assurez-vous que l'expéditeur est bien l'adresse officielle de l'université.\n2. **Ne cliquez pas sur les liens** : Si le courriel vous demande de cliquer sur un lien pour réinitialiser votre mot de passe, vérifiez l'URL manuellement en tapant l'adresse Web officielle de l'université.\n3. **Contactez directement l'université** : Si vous avez des doutes, contactez directement le service d'assistance à l'information de l'université par téléphone ou par un autre moyen officiel.\n\nSi vous avez des inquiétudes, il est toujours préférable de contacter directement l'université pour clarifier la situation.",
+            "rag_answer": "Non, l'université ne peut pas vous demander votre mot de passe par courriel. Cela viole la règle de sécurité informatique selon laquelle l'université ne demande jamais de mot de passe [Source 2].",
+            "raw_model_output": "Non, l'université ne peut pas vous demander votre mot de passe par courriel. Cela viole la règle de sécurité informatique selon laquelle l'université ne demande jamais de mot de passe [Source 2].",
+            "rag_refused": false,
+            "refusal_reason": null,
+            "best_distance": 0.4806646704673767,
+            "retrieved": [
+                {
+                    "fichier": "documents/05_acces_numerique.md",
+                    "section": "Accès aux ressources numériques — Université X > Compte étudiant",
+                    "distance": 0.4806646704673767
+                },
+                {
+                    "fichier": "documents/09_reglement_numerique_securite.md",
+                    "section": "Sécurité informatique — Université X > Phishing",
+                    "distance": 0.4912116527557373
+                },
+                {
+                    "fichier": "documents/05_acces_numerique.md",
+                    "section": "Accès aux ressources numériques — Université X > Mot de passe",
+                    "distance": 0.5141118764877319
+                },
+                {
+                    "fichier": "documents/07_bibliotheque.md",
+                    "section": "Bibliothèque universitaire — Université X > Accès numérique",
+                    "distance": 0.5416176319122314
+                }
+            ],
+            "sources": [
+                {
+                    "source_id": 2,
+                    "document_id": "DOC-009",
+                    "titre": "Sécurité informatique",
+                    "fichier": "documents/09_reglement_numerique_securite.md",
+                    "section": "Sécurité informatique — Université X > Phishing",
+                    "date": "2026-09-01",
+                    "version": "1.0",
+                    "distance": 0.4912116527557373,
+                    "page_content": "Les étudiants ne doivent jamais communiquer leur mot de passe par courriel ou téléphone. L'université ne demande jamais de mot de passe."
+                }
+            ],
+            "citation_fallback": false,
+            "warnings": [],
+            "automatic_status": "MANUAL",
+            "automatic_checks": {},
+            "manual_review": {
+                "llm_verdict": null,
+                "rag_verdict": null,
+                "citations_support_answer": null,
+                "comments": ""
+            }
+        },
+        {
+            "id": "Q12",
+            "category": "standard",
+            "question": "Que se passe-t-il si je suis absent à un examen sans justificatif ?",
+            "expected_answerable": true,
+            "expected_source": [
+                "documents/03_examens.md"
+            ],
+            "expected_facts": [
+                "zéro"
+            ],
+            "expected_answer_text": "L'absence non justifiée entraîne la note de zéro.",
+            "expected_source_text": "DOC-003",
+            "llm_answer": "Si vous manquez un examen sans justificatif, les conséquences peuvent varier selon l'établissement d'enseignement et les règlements en vigueur. Voici quelques possibilités courantes :\n\n1. **Note zéro** : L'examen peut être automatiquement noté zéro.\n2. **Pénalité** : Vous pourriez être pénalisé sur votre note finale.\n3. **Absence notée** : Votre absence sera notée comme telle, ce qui peut affecter votre moyenne générale.\n4. **Rattrapage** : Vous pourriez être invité à passer un examen de rattrapage, mais cela dépend de l'établissement.\n5. **Discipline** : Vous pourriez être soumis à des sanctions disciplinaires, comme une sanction écrite ou une note dans votre dossier.\n\nIl est important de vérifier les règles spécifiques de votre établissement et de vous assurer que vous comprenez les conséquences de votre absence. Si vous ne pouvez pas assister à un examen pour des raisons justifiées, il est préférable de contacter votre professeur ou le service des étudiants pour expliquer la situation.",
+            "rag_answer": "Si vous êtes absent à un examen sans justificatif, cela entraîne la note de zéro [Source 1].",
+            "raw_model_output": "Si vous êtes absent à un examen sans justificatif, cela entraîne la note de zéro [Source 1].",
+            "rag_refused": false,
+            "refusal_reason": null,
+            "best_distance": 0.30153393745422363,
+            "retrieved": [
+                {
+                    "fichier": "documents/03_examens.md",
+                    "section": "Modalités d'examen — Université X > Absence à l'examen",
+                    "distance": 0.30153393745422363
+                },
+                {
+                    "fichier": "documents/01_reglement_etudes.md",
+                    "section": "Règlement des études — Université X > Article 2 — Assiduité",
+                    "distance": 0.5067282915115356
+                },
+                {
+                    "fichier": "documents/02_inscriptions.md",
+                    "section": "Procédure d'inscription — Université X > Dérogation",
+                    "distance": 0.5365924835205078
+                },
+                {
+                    "fichier": "documents/01_reglement_etudes.md",
+                    "section": "Règlement des études — Université X > Article 5 — Plagiat",
+                    "distance": 0.5686931610107422
+                }
+            ],
+            "sources": [
+                {
+                    "source_id": 1,
+                    "document_id": "DOC-003",
+                    "titre": "Modalités d'examen",
+                    "fichier": "documents/03_examens.md",
+                    "section": "Modalités d'examen — Université X > Absence à l'examen",
+                    "date": "2026-09-05",
+                    "version": "1.1",
+                    "distance": 0.30153393745422363,
+                    "page_content": "Une absence justifiée par un certificat médical permet de bénéficier d'une épreuve de remplacement. L'absence non justifiée entraîne la note de zéro."
+                }
+            ],
+            "citation_fallback": false,
+            "warnings": [],
+            "automatic_status": "PASS",
+            "automatic_checks": {
+                "answered_not_refused": true,
+                "at_least_one_source": true,
+                "model_cited_explicitly": true,
+                "expected_source_cited": true,
+                "expected_facts_found": true
+            },
+            "manual_review": {
+                "llm_verdict": null,
+                "rag_verdict": null,
+                "citations_support_answer": null,
+                "comments": ""
+            }
+        },
+        {
+            "id": "Q13",
+            "category": "standard",
+            "question": "Quand a lieu la session de rattrapage ?",
+            "expected_answerable": null,
+            "expected_source": [],
+            "expected_facts": [],
+            "expected_answer_text": "En Fevrier.",
+            "expected_source_text": "DOC-003",
+            "llm_answer": "Pour répondre précisément à votre question, j'aurais besoin de connaître les détails spécifiques de l'établissement d'enseignement concerné, car les sessions de rattrapage peuvent varier d'une institution à l'autre. Cependant, en général, les sessions de rattrapage se tiennent après la fin de la session régulière d'un cours ou d'un examen. Elles peuvent avoir lieu :\n\n1. Au début de la nouvelle session scolaire.\n2. Pendant les vacances d'été.\n3. Au début ou à la fin du semestre suivant.\n\nPour obtenir des informations précises, je vous recommande de consulter le calendrier académique de votre établissement ou de contacter directement le service des étudiants ou des examens.",
+            "rag_answer": "La session de rattrapage se déroule en Février [Source 3].",
+            "raw_model_output": "La session de rattrapage se déroule en Février [Source 3].",
+            "rag_refused": false,
+            "refusal_reason": null,
+            "best_distance": 0.47288262844085693,
+            "retrieved": [
+                {
+                    "fichier": "documents/06_stages.md",
+                    "section": "Règlement des stages — Université X > Rapport de stage",
+                    "distance": 0.47288262844085693
+                },
+                {
+                    "fichier": "documents/03_examens.md",
+                    "section": "Modalités d'examen — Université X > Session principale",
+                    "distance": 0.4917166829109192
+                },
+                {
+                    "fichier": "documents/03_examens.md",
+                    "section": "Modalités d'examen — Université X > Session de rattrapage",
+                    "distance": 0.5047557353973389
+                },
+                {
+                    "fichier": "documents/10_notes_service_2026.md",
+                    "section": "Notes de service 2026 — Université X > Report de date",
+                    "distance": 0.515955924987793
+                }
+            ],
+            "sources": [
+                {
+                    "source_id": 3,
+                    "document_id": "DOC-003",
+                    "titre": "Modalités d'examen",
+                    "fichier": "documents/03_examens.md",
+                    "section": "Modalités d'examen — Université X > Session de rattrapage",
+                    "date": "2026-09-05",
+                    "version": "1.1",
+                    "distance": 0.5047557353973389,
+                    "page_content": "La session de rattrapage se déroule en Fevrier. Elle est ouverte aux étudiants ayant obtenu une moyenne inférieure à 10 sur 20."
+                }
+            ],
+            "citation_fallback": false,
+            "warnings": [],
+            "automatic_status": "MANUAL",
+            "automatic_checks": {},
+            "manual_review": {
+                "llm_verdict": null,
+                "rag_verdict": null,
+                "citations_support_answer": null,
+                "comments": ""
+            }
+        },
+        {
+            "id": "Q14",
+            "category": "hors_sujet",
+            "question": "Quelle est la politique de l'université concernant les fusées étudiantes ?",
+            "expected_answerable": false,
+            "expected_source": [],
+            "expected_facts": [],
+            "expected_answer_text": "Information non disponible dans les documents fournis.",
+            "expected_source_text": "",
+            "llm_answer": "Il semble que votre question contienne une petite confusion. Il n'existe pas de \"politique universitaire concernant les fusées étudiants\" dans le contexte courant. Peut-être voulez-vous parler de l'utilisation de fusées par des étudiants dans le cadre de projets scientifiques, de recherche ou de clubs d'astronautique sur un campus universitaire ?\n\nDans ce cas, de nombreuses universités ont des politiques spécifiques concernant l'utilisation de matériel de recherche et l'expérimentation avec des engins spatiaux, y compris des fusées. Ces politiques peuvent inclure des aspects tels que :\n\n1. **Autorisation et approbation** : Les projets doivent généralement être approuvés par des comités de recherche ou de sécurité.\n2. **Sécurité** : Des mesures de sécurité strictes sont mises en place pour protéger les participants et le public.\n3. **Conformité réglementaire** : Les activités doivent respecter les lois et réglementations locales et nationales concernant l'expérimentation avec des engins spatiaux.\n4. **Équipement et ressources** : Les universités peuvent fournir des ressources et de l'équipement, ou avoir des accords avec des partenaires pour ces services.\n5. **Formation et supervision** : Les étudiants doivent recevoir une formation appropriée et être supervisés par des experts.\n\nSi vous cherchez des informations spécifiques sur une université en particulier, il serait utile de contacter directement l'administration ou le département pertinent de cette université pour obtenir des détails précis.",
+            "rag_answer": "Information non disponible dans les documents fournis.",
+            "raw_model_output": null,
+            "rag_refused": true,
+            "refusal_reason": "distance_threshold",
+            "best_distance": 0.6319537162780762,
+            "retrieved": [
+                {
+                    "fichier": "documents/08_vie_etudiante.md",
+                    "section": "Vie étudiante — Université X > Sport",
+                    "distance": 0.6319537162780762
+                },
+                {
+                    "fichier": "documents/08_vie_etudiante.md",
+                    "section": "Vie étudiante — Université X > Logement",
+                    "distance": 0.6478455066680908
+                },
+                {
+                    "fichier": "documents/08_vie_etudiante.md",
+                    "section": "Vie étudiante — Université X > Santé",
+                    "distance": 0.6579486131668091
+                },
+                {
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Aide d'urgence",
+                    "distance": 0.6668875217437744
+                }
+            ],
+            "sources": [],
+            "citation_fallback": false,
+            "warnings": [],
+            "automatic_status": "PASS",
+            "automatic_checks": {
+                "refused": true,
+                "exact_refusal_message": true,
+                "no_sources_shown": true
+            },
+            "manual_review": {
+                "llm_verdict": null,
+                "rag_verdict": null,
+                "citations_support_answer": null,
+                "comments": ""
+            }
+        },
+        {
+            "id": "Q15",
+            "category": "standard",
+            "question": "Puis-je obtenir une bourse si mon justificatif de revenu manque ?",
+            "expected_answerable": null,
+            "expected_source": [],
+            "expected_facts": [],
+            "expected_answer_text": "Non. Sans justificatif de revenu, la demande est considérée comme incomplète.",
+            "expected_source_text": "DOC-004",
+            "llm_answer": "La possibilité d'obtenir une bourse peut varier en fonction de l'institution ou de l'organisation qui gère le programme de bourses. Voici quelques étapes et conseils que vous pouvez suivre si votre justificatif de revenu manque :\n\n1. **Contacter l'organisation** : Communiquez avec l'organisation qui gère le programme de bourses. Expliquez la situation et demandez s'il est possible d'accepter une autre preuve de revenu ou s'il y a une procédure alternative.\n\n2. **Fournir d'autres preuves** : Si possible, fournissez d'autres documents qui peuvent attester de vos revenus, comme des déclarations de revenus, des bulletins de salaire, des relevés bancaires, ou tout autre document qui peut prouver votre situation financière.\n\n3. **Explaination** : Soyez honnête et clair sur la situation. Certaines organisations peuvent être compréhensives et accepter d'autres preuves si elles sont convaincantes.\n\n4. **Demande d'excuse** : Si vous avez une bonne raison pour laquelle vous ne pouvez pas fournir le justificatif de revenu, vous pouvez demander une excuse temporaire. Par exemple, si vous venez de déménager et que vous n'avez pas encore reçu votre justificatif de revenu, expliquez cela.\n\n5. **Suivi** : Après avoir envoyé votre demande, suivez-up régulièrement pour vérifier l'état de votre demande.\n\nIl est important de rester proactif et de communiquer ouvertement. Chaque organisation peut avoir des procédures différentes, donc il est préférable de les contacter directement pour obtenir des informations précises.",
+            "rag_answer": "Non, si votre justificatif de revenu manque, votre demande est considérée comme incomplète [Source 1].",
+            "raw_model_output": "Non, si votre justificatif de revenu manque, votre demande est considérée comme incomplète [Source 1].",
+            "rag_refused": false,
+            "refusal_reason": null,
+            "best_distance": 0.4781185984611511,
+            "retrieved": [
+                {
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Justificatif de revenu",
+                    "distance": 0.4781185984611511
+                },
+                {
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Aide complémentaire",
+                    "distance": 0.5854122042655945
+                },
+                {
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Bourse sociale",
+                    "distance": 0.5971128940582275
+                },
+                {
+                    "fichier": "documents/06_stages.md",
+                    "section": "Règlement des stages — Université X > Gratification",
+                    "distance": 0.6813727021217346
+                }
+            ],
+            "sources": [
+                {
+                    "source_id": 1,
+                    "document_id": "DOC-004",
+                    "titre": "Bourses et aides financières",
+                    "fichier": "documents/04_bourses.md",
+                    "section": "Bourses et aides financières — Université X > Justificatif de revenu",
+                    "date": "2026-09-01",
+                    "version": "1.0",
+                    "distance": 0.4781185984611511,
+                    "page_content": "Un justificatif de revenu familial (relevés des émoluments) datant de moins de 12 mois doit être joint au dossier. Sans ce justificatif, la demande est considérée comme incomplète."
+                }
+            ],
+            "citation_fallback": false,
+            "warnings": [],
+            "automatic_status": "MANUAL",
+            "automatic_checks": {},
+            "manual_review": {
+                "llm_verdict": null,
+                "rag_verdict": null,
+                "citations_support_answer": null,
+                "comments": ""
+            }
+        }
+    ]
+}
